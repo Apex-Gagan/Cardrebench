@@ -1,0 +1,6 @@
+# Netlify redirects. Lives in site/ so a drag-and-drop deploy of this folder keeps them.
+# The www host lands on the apex domain.
+https://www.cadrebench.com/*  https://cadrebench.com/:splat  301!
+# The separate leaders page was folded into the home page on 2026-10-10.
+/leaders       /#community  301
+/leaders.html  /#community  301

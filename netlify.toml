@@ -1,0 +1,10 @@
+# Netlify settings for cadrebench.com. The site is plain static files in site/; the chat assistant's server half is
+# the function in netlify/functions/chat/. Redirects and headers live in site/_redirects and site/_headers.
+# Deploy with the Netlify CLI from this folder (`netlify deploy --prod`): dragging site/ into Netlify would leave the
+# chat function out.
+[build]
+  publish = "site"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

@@ -1,0 +1,9 @@
+{
+  "name": "cadrebench-site",
+  "private": true,
+  "description": "cadrebench.com: static pages in site/ and the chat function in netlify/functions/. The pages need nothing; the Netlify CLI bundles these for the function.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.131.0",
+    "@netlify/blobs": "^11.1.4"
+  }
+}
